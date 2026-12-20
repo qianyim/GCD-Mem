@@ -1,0 +1,16 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS metadata
+.DS_Store
+
+# Experiment outputs & checkpoints
+outputs/
+results/
+checkpoints/
+*.pt
+*.pth
+*.log
